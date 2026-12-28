@@ -27,7 +27,6 @@ let width = 0, height = 0, unit = 0;
 const letters = "люблютебя";
 const atlas = document.createElement("canvas");
 const ink = atlas.getContext("2d");
-// Blend pigment tones continuously to avoid bands of bright contour lines.
 const pigments = [[68, 29, 39], [114, 37, 48], [169, 43, 56], [205, 63, 73],
     [229, 115, 117], [249, 163, 137], [255, 216, 190]];
 function pigment(value) {
